@@ -1,0 +1,98 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    box-sizing: border-box;
+}
+
+body {
+    background: #fff;
+}
+.topbar{position:fixed;left:0;right:0;top:0;height:68px;background:rgba(10,10,10,.55);backdrop-filter:blur(4px);z-index:50}
+  .topbar .wrap{display:flex;align-items:center;justify-content:space-between;height:68px;padding:0 20px}
+  .brand{display:flex;align-items:center;gap:12px;color:#fff}
+  .logo-mark{width:46px;height:34px;border-radius:6px;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#ff4d6d,#8f2fff);color:#fff;font-weight:700}
+  .nav{display:flex;gap:18px;align-items:center}
+  .nav a{color:#eee;font-size:14px;padding:8px 6px}
+  .btn-contact{background:#ff3b4d;color:#fff;padding:8px 14px;border-radius:6px;border:none;font-weight:600;cursor:pointer}
+
+
+/* HERO SECTION */
+.hero {
+    background: url('https://images.unsplash.com/photo-1517433456452-f9633a875f6f') 
+    center/cover no-repeat;
+    padding: 70px 20px;
+    color: white;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    max-width: 900px;
+    margin: auto;
+    line-height: 1.6;
+}
+
+/* SERVICES GRID */
+.services {
+    padding: 50px 7%;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+}
+
+.service-card {
+    position: relative;
+    overflow: hidden;
+    border-radius: 8px;
+    text-decoration: none;
+    color: white;
+}
+
+.service-card img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    transition: 0.4s;
+}
+
+/* dark overlay */
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.55);
+    transition: 0.4s;
+}
+
+/* text inside card */
+.service-card h2 {
+    position: absolute;
+    bottom: 70px;
+    left: 20px;
+    font-size: 22px;
+}
+
+.service-card p {
+    position: absolute;
+    bottom: 30px;
+    left: 20px;
+    right: 20px;
+    font-size: 14px;
+    line-height: 1.4;
+}
+
+/* Hover effect */
+.service-card:hover img {
+    transform: scale(1.1);
+}
+
+.service-card:hover .overlay {
+    background: rgba(0,0,0,0.65);
+}

@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Us</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+/* RESET */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Poppins", sans-serif;
+}
+
+body{
+    background:#fff;
+    color:#222;
+    line-height:1.6;
+}
+
+.topbar{position:fixed;left:0;right:0;top:0;height:68px;background:rgba(10,10,10,.55);backdrop-filter:blur(4px);z-index:50}
+  .topbar .wrap{display:flex;align-items:center;justify-content:space-between;height:68px;padding:0 20px}
+  .brand{display:flex;align-items:center;gap:12px;color:#fff}
+  .logo-mark{width:46px;height:34px;border-radius:6px;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#ff4d6d,#8f2fff);color:#fff;font-weight:700}
+  .nav{display:flex;gap:18px;align-items:center}
+  .nav a{color:#eee;font-size:14px;padding:8px 6px}
+  .btn-contact{background:#ff3b4d;color:#fff;padding:8px 14px;border-radius:6px;border:none;font-weight:600;cursor:pointer}
+
+
+.header-banner{
+    width:100%;
+    height:380px;
+    background:url("https://images.unsplash.com/photo-1521791055366-0d553872125f") center/cover no-repeat;
+    position:relative;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.header-banner::after{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:rgba(0,0,0,0.55);
+}
+
+.header-banner h1{
+    position:relative;
+    color:#fff;
+    font-size:42px;
+    font-weight:700;
+}
+
+.about-container{
+    width:90%;
+    max-width:1200px;
+    margin:40px auto;
+    text-align:center;
+}
+
+.about-container p{
+    font-size:15px;
+    margin-top:15px;
+    color:#333;
+}
+
+.section{
+    width:90%;
+    max-width:1200px;
+    margin:50px auto;
+}
+
+.row{
+    display:flex;
+    gap:40px;
+}
+
+.row img{
+    width:100%;
+    max-width:450px;
+    border-radius:6px;
+    object-fit:cover;
+}
+
+.content h3{
+    color:#b80000;
+    font-size:22px;
+    margin-bottom:5px;
+}
+
+.content h2{
+    font-size:28px;
+    margin-bottom:10px;
+}
+
+.line{
+    width:60px;
+    height:3px;
+    background:#b80000;
+    margin:10px 0;
+}
+
+
+.mission-vision{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:25px;
+    margin-top:40px;
+}
+
+.mv-card{
+    background:#fff;
+    border:1px solid #ddd;
+    padding:20px;
+    border-radius:8px;
+}
+
+.mv-card img{
+    width:100%;
+    height:260px;
+    object-fit:cover;
+    border-radius:6px;
+    margin-bottom:15px;
+}
+
+.mv-card h3{
+    margin-bottom:10px;
+    font-size:20px;
+    font-weight:600;
+}
+
+
+.testimonials{
+    margin-top:40px;
+    background:#111;
+    color:#fff;
+    padding:40px 0;
+}
+
+.test-title{
+    width:90%;
+    max-width:1200px;
+    margin:0 auto 30px;
+}
+
+.test-title h2{
+    font-size:26px;
+    margin-bottom:5px;
+}
+
+
+.test-row{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+    display:flex;
+    gap:20px;
+}
+
+.test-card{
+    background:#1c1c1c;
+    padding:20px;
+    border-radius:8px;
+    flex:1;
+}
+
+.test-card .stars{
+    color:gold;
+    margin-bottom:10px;
+}
+
+.test-card p{
+    margin-bottom:15px;
+    font-size:14px;
+}
+
+.test-user{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.test-user img{
+    width:45px;
+    height:45px;
+    border-radius:50%;
+    object-fit:cover;
+}
+
+footer{
+    background:#111;
+    color:#ccc;
+    padding:35px 0;
+    margin-top:40px;
+    text-align:center;
+}
+
+footer p{
+    font-size:13px;
+}
+
+
+@media(max-width:900px){
+
+    .row{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .mission-vision{
+        grid-template-columns:1fr;
+    }
+
+    .test-row{
+        flex-direction:column;
+    }
+}
+
+</style>
+</head>
+
+<body>
+     <div class="topbar">
+    <div class="wrap">
+      <div class="brand">
+        <div class="logo-mark">RS</div>
+        <div style="color:#fff;font-weight:600">RIS SERVICE</div>
+      </div>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="About.html">About</a>
+        <a href="Team.html">Team</a>
+      
+         <a href="project.html">Our Project</a>
+        <a href="Service.html">Our Services</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <button class="btn-contact">Contact Us</button>
+    </div>
+  </div>
+
+<section class="header-banner">
+    <h1>About Us</h1>
+</section>
+
+
+<div class="about-container">
+    <p>
+        Random IT Solutions Pvt. Ltd. is a totally IT solutions and services provider, RIS offering a diverse range of IT products...  
+        (hiiiiiiiiiiiiiiiiiiiii i am the one and only)
+    </p>
+</div>
+
+
+<section class="section">
+    <div class="row">
+        <img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e" alt="">
+        <div class="content">
+            <h3>Who</h3>
+            <h2>We Are?</h2>
+            <div class="line"></div>
+            <p>
+                (hiiiiiiiiiiiiiiiiiiiii i am the one and only)
+            </p>
+        </div>
+    </div>
+</section>
+
+
+<section class="section">
+    <div class="row">
+        <div class="content">
+            <h3>Why</h3>
+            <h2>Choose Us</h2>
+            <div class="line"></div>
+            <p>
+                (hiiiiiiiiiiiiiiiiiiiii i am the one and only)
+            </p>
+        </div>
+        <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4" alt="">
+    </div>
+</section>
+
+<!-- OUR MISSION & VISION -->
+<section class="section">
+    <h3 style="color:#b80000;">Our</h3>
+    <h2>Mission & Vision</h2>
+    <div class="line"></div>
+
+    <div class="mission-vision">
+
+        <div class="mv-card">
+            <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d" alt="">
+            <h3>Our Mission</h3>
+            <p>Your mission text here…</p>
+        </div>
+
+        <div class="mv-card">
+            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085" alt="">
+            <h3>Our Vision</h3>
+            <p>Your vision text here…</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- CLIENTS SAY -->
+<section class="testimonials">
+    <div class="test-title">
+        <h2>See What Our Clients Say About Us</h2>
+        <div class="line" style="background:#fff;"></div>
+    </div>
+
+    <div class="test-row">
+
+        <div class="test-card">
+            <div class="stars">★★★★★</div>
+            <p>This calendar app has been a lifesaver…</p>
+            <div class="test-user">
+                <img src="https://randomuser.me/api/portraits/women/1.jpg">
+                <div>
+                    <strong>Sophie Moore</strong><br>
+                    Head of Marketing
+                </div>
+            </div>
+        </div>
+
+        <div class="test-card">
+            <div class="stars">★★★★★</div>
+            <p>I love how user-friendly this app is…</p>
+            <div class="test-user">
+                <img src="https://randomuser.me/api/portraits/women/2.jpg">
+                <div>
+                    <strong>Sophie More</strong><br>
+                    CTO of Lambda
+                </div>
+            </div>
+        </div>
+
+        <div class="test-card">
+            <div class="stars">★★★★★</div>
+            <p>This app has saved me so much…</p>
+            <div class="test-user">
+                <img src="https://randomuser.me/api/portraits/men/3.jpg">
+                <div>
+                    <strong>Adam Greely</strong><br>
+                    Developer
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
+<footer>
+    <p>© 2024 Global Infotech. All rights reserved.</p>
+</footer>
+
+</body>
+</html>

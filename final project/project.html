@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport"content="width=device-width, initial-scale=1.0">
+<title>Our Projects</title>
+<style>
+    body{
+        margin:0;
+        font-family:Arial, sans-serif;
+        background:#fff;
+        color:#333;
+    }
+
+    .topbar{position:fixed;left:0;right:0;top:0;height:68px;background:rgba(10,10,10,.55);backdrop-filter:blur(4px);z-index:50}
+  .topbar .wrap{display:flex;align-items:center;justify-content:space-between;height:68px;padding:0 20px}
+  .brand{display:flex;align-items:center;gap:12px;color:#fff}
+  .logo-mark{width:46px;height:34px;border-radius:6px;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#ff4d6d,#8f2fff);color:#fff;font-weight:700}
+  .nav{display:flex;gap:18px;align-items:center}
+  .nav a{color:#eee;font-size:14px;padding:8px 6px}
+  .btn-contact{background:#ff3b4d;color:#fff;padding:8px 14px;border-radius:6px;border:none;font-weight:600;cursor:pointer}
+
+    /* HEADER SECTION */
+    .header{
+        background:url('https://via.placeholder.com/1500x400') center/cover no-repeat;
+        padding:90px 20px;
+        text-align:center;
+        color:#fff;
+        position:relative;
+    }
+    .header::after{
+        content:"";
+        position:absolute;
+        top:0; left:0; width:100%; height:100%;
+        background:rgba(0,0,0,0.65);
+    }
+    .header-content{
+        position:relative;
+        z-index:2;
+        max-width:900px;
+        margin:auto;
+    }
+    .header h1{
+        margin:0;
+        font-size:38px;
+        font-weight:bold;
+    }
+    .header p{
+        font-size:15px;
+        margin-top:10px;
+        line-height:1.6;
+    }
+
+    /* SECTION TITLE */
+    .section{
+        padding:40px 20px;
+        max-width:1250px;
+        margin:auto;
+    }
+    .section h2{
+        font-size:34px;
+        margin:0;
+        font-weight:bold;
+    }
+    .section span{
+        color:#c00;
+        font-weight:bold;
+    }
+
+    .line{
+        width:120px;
+        height:3px;
+        background:#c00;
+        margin-top:10px;
+        margin-bottom:30px;
+    }
+
+    /* PROJECT GRID */
+    .grid{
+        display:grid;
+        grid-template-columns:repeat(auto-fit, minmax(260px,1fr));
+        gap:25px;
+    }
+
+    .card{
+        border:1px solid #ddd;
+        border-radius:4px;
+        overflow:hidden;
+        background:#fff;
+    }
+    .card img{
+        width:100%;
+        height:230px;
+        object-fit:cover;
+    }
+    .card-body{
+        padding:15px;
+    }
+    .card-body h3{
+        margin:0;
+        font-size:18px;
+        font-weight:bold;
+    }
+    .card-body p{
+        margin-top:10px;
+        font-size:14px;
+        line-height:1.5;
+    }
+
+    /* VIEW MORE BUTTON */
+    .view-btn{
+        text-align:center;
+        margin:40px 0;
+    }
+    .view-btn button{
+        padding:10px 25px;
+        border:1px solid #333;
+        background:#fff;
+        cursor:pointer;
+        border-radius:4px;
+        font-size:14px;
+    }
+    .view-btn button:hover{
+        background:#333;
+        color:#fff;
+    }
+
+    /* FOOTER */
+    footer{
+        background:#111;
+        color:#ccc;
+        padding:50px 20px;
+        margin-top:40px;
+    }
+    .footer-grid{
+        max-width:1200px;
+        margin:auto;
+        display:grid;
+        grid-template-columns:repeat(auto-fit, minmax(250px,1fr));
+        gap:40px;
+    }
+    footer p, footer a{
+        font-size:14px;
+        color:#ccc;
+        margin:6px 0;
+        text-decoration:none;
+    }
+    .footer-title{
+        color:#fff;
+        font-size:17px;
+        font-weight:bold;
+        margin-bottom:10px;
+    }
+    .social-icons a{
+        margin-right:10px;
+        font-size:16px;
+        color:#fff;
+        text-decoration:none;
+    }
+    .copyright{
+        text-align:center;
+        margin-top:40px;
+        font-size:13px;
+        opacity:0.7;
+    }
+
+</style>
+</head>
+
+<body>
+  <div class="topbar">
+    <div class="wrap">
+      <div class="brand">
+        <div class="logo-mark">RS</div>
+        <div style="color:#fff;font-weight:600">RIS SERVICE</div>
+      </div>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="About.html">About</a>
+        <a href="Team.html">Team</a>
+        <a href="TechPartner.html">Tech Partner</a>
+         <a href="project.html">Our Project</a>
+        <a href="Service.html">Our Services</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <button class="btn-contact">Contact Us</button>
+    </div>
+  </div>
+
+<div class="header">
+    <div class="header-content">
+        <h1>Our Projects</h1>
+        <p>
+            Random IT Solutions Pvt. Ltd. is a totally IT solutions and services provider, 
+            RIS offering a diverse range of IT products (hardware and software) solutions and services. 
+            The company is leading that winning combination with unparalleled experience in IT consultancy, 
+            IT support, networking, hardware supply, repairing, maintenance and installations.
+        </p>
+    </div>
+</div>
+
+<!-- PROJECT SECTION -->
+<div class="section">
+    <h2><span>Repair &</span> Maintenance</h2>
+    <div class="line"></div>
+
+    <div class="grid">
+        <!-- 8 Cards -->
+        <!-- Repeat same style 8 times -->
+        <div class="card">
+            <img src="Frame 22.png">
+            <div class="card-body">
+                <h3>Repair & Maintenance</h3>
+                <p>
+                    Random IT Solutions Pvt. Ltd. is a totally IT solutions and services provider, 
+                    RIS offering a diverse range of IT products (hardware and software) solutions and services.
+                </p>
+            </div>
+        </div>
+
+        <!-- Copying same card 7 more times -->
+        <div class="card">
+            <img src="Frame 22.png">
+            <div class="card-body">
+                <h3>Repair & Maintenance</h3>
+                <p>
+                    Random IT Solutions Pvt. Ltd. is a totally IT solutions and services provider...
+                </p>
+            </div>
+        </div>
+
+        <div class="card"><img src="Frame 22.png"><div class="card-body"><h3>Repair & Maintenance</h3><p>Random IT Solutions Pvt. Ltd...</p></div></div>
+        <div class="card"><img src="Frame 22.png"><div class="card-body"><h3>Repair & Maintenance</h3><p>Random IT Solutions Pvt. Ltd...</p></div></div>
+        <div class="card"><img src="Frame 22.png"><div class="card-body"><h3>Repair & Maintenance</h3><p>Random IT Solutions Pvt. Ltd...</p></div></div>
+        <div class="card"><img src="Frame 22.png"><div class="card-body"><h3>Repair & Maintenance</h3><p>Random IT Solutions Pvt. Ltd...</p></div></div>
+        <div class="card"><img src="Frame 22.png"><div class="card-body"><h3>Repair & Maintenance</h3><p>Random IT Solutions Pvt. Ltd...</p></div></div>
+        <div class="card"><img src="Frame 22.png0"><div class="card-body"><h3>Repair & Maintenance</h3><p>Random IT Solutions Pvt. Ltd...</p></div></div>
+
+    </div>
+
+    <div class="view-btn">
+        <button>View More</button>
+    </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+    <div class="footer-grid">
+        <div>
+            <p class="footer-title">Contact</p>
+            <p>hello@randomitsolution.com</p>
+            <p>+91 8448870418, +91 8507541015</p>
+            <p>2315/23D, 2nd Floor, Near Atul Kataria Chowk, Gurugram</p>
+        </div>
+
+        <div>
+            <p class="footer-title">Home</p>
+            <p>Introduction</p>
+            <p>Our Clients</p>
+            <p>Our Services</p>
+            <p>Team Management</p>
+        </div>
+
+        <div>
+            <p class="footer-title">About Us</p>
+            <p>Company</p>
+            <p>Achievements</p>
+            <p>Our Goals</p>
+        </div>
+
+        <div>
+            <p class="footer-title">Follow us on</p>
+            <div class="social-icons">
+                <a href="#">FB</a>
+                <a href="#">TW</a>
+                <a href="#">IG</a>
+                <a href="#">IN</a>
+            </div>
+        </div>
+    </div>
+
+    <p class="copyright">
+        © 2024 Global Infotech. All rights reserved.
+    </p>
+</footer>
+
+</body>
+</html>

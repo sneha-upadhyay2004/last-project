@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>RIS Service — Replica</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+   
+    --dark:#0d0d0f;
+    --muted:#777;
+    --bg:#f6f6f6;
+    --blue-left-start:#3b2a59;
+    --blue-left-end:#5b3ea6;
+    --maxw:1180px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:"Poppins",system-ui,Arial,sans-serif;color:#222;background:#fff;line-height:1.5}
+  a{text-decoration:none;color:inherit}
+  
+
+  /* TOP NAV */
+  .topbar{position:fixed;left:0;right:0;top:0;height:68px;background:rgba(10,10,10,.55);backdrop-filter:blur(4px);z-index:50}
+  .topbar .wrap{display:flex;align-items:center;justify-content:space-between;height:68px;padding:0 20px}
+  .brand{display:flex;align-items:center;gap:12px;color:#fff}
+  .logo-mark{width:46px;height:34px;border-radius:6px;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#ff4d6d,#8f2fff);color:#fff;font-weight:700}
+  .nav{display:flex;gap:18px;align-items:center}
+  .nav a{color:#eee;font-size:14px;padding:8px 6px}
+  .btn-contact{background:#ff3b4d;color:#fff;padding:8px 14px;border-radius:6px;border:none;font-weight:600;cursor:pointer}
+
+  /* HERO (image-only or background image) */
+  .hero{
+    margin-top:0px;
+    position:relative;
+    height:640px;
+    background-image: url('back.png'); 
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    align-items:center;
+    color:#fff;
+  }
+  /* dark overlay and center content region */
+  .hero::after{
+    content:"";
+    position:absolute;inset:0;
+    background:linear-gradient(180deg, rgba(4,4,4,.55) 0%, rgba(4,4,4,.65) 60%);
+  }
+  .hero .hero-inner{position:relative;z-index:2;display:flex;gap:28px;align-items:flex-start;width:100%;padding:48px 20px;max-width:var(--maxw);margin:0 auto}
+  .hero-left{flex:1;color:rgba(255,255,255,0.95)}
+  .hero-left h1{font-size:82px;letter-spacing:6px;margin-bottom:12px;font-weight:700;text-transform:uppercase}
+  .hero-left p{max-width:720px;color:rgba(255,255,255,.85);margin-bottom:18px}
+  /* hero right small boxes */
+  .hero-right{width:360px;display:flex;flex-direction:column;gap:14px;align-items:flex-end}
+  .mini-card{background:rgba(255,255,255,0.04);border-radius:8px;padding:16px;color:#fff;width:100%;border:1px solid rgba(255,255,255,0.04)}
+  .mini-card .title{font-weight:600;margin-bottom:6px}
+  .mini-card .muted{color:rgba(255,255,255,0.7);font-size:13px}
+
+  /* PARTNERS BAR */
+  .partners-bar{background:#fff;border-top:1px solid #e7e7e7;border-bottom:1px solid #eee;padding:14px 0}
+  .partners-bar .wrap{display:flex;align-items:center;gap:18px;padding:0 20px}
+  .partners-bar .title{color:#b82f2f;font-weight:700;font-size:15px}
+  .partners{display:flex;gap:20px;margin-left:6px;align-items:center}
+  .partners img{height:34px;filter:grayscale(100%);opacity:.95}
+
+  /* MAIN CONTENT */
+  main{background:var(--bg);padding:34px 0 80px}
+  section{background:#fff;margin:28px 0;padding:28px;border-radius:4px;border:1px solid #eee}
+
+  /* WHY CHOOSE US */
+  .why{display:flex;gap:28px;align-items:flex-start;max-width:var(--maxw);margin:0 auto;padding:30px}
+  .why-left{width:44%}
+  .why-left img{width:100%;border-radius:6px;display:block}
+  .why-right{flex:1;padding-left:8px}
+  .why-right h5{color:#c62828;font-weight:700;margin-bottom:8px}
+  .why-right h3{font-size:26px;margin-bottom:12px}
+  .why-right p{color:#444}
+
+  /* SERVICES (left blue box + right cards) */
+  .services-row{display:flex;gap:22px;align-items:flex-start;max-width:var(--maxw);margin:0 auto;padding:8px 20px}
+  .services-left{width:320px;border-radius:6px;padding:28px;color:#fff;background:linear-gradient(180deg,var(--blue-left-start),var(--blue-left-end));box-shadow:0 10px 30px rgba(59,42,89,.08)}
+  .services-left h4{font-size:20px;margin-bottom:8px}
+  .services-left p{color:rgba(255,255,255,0.9);font-size:14px}
+  .services-left .cta{margin-top:18px;display:inline-block;background:#fff;color:var(--blue-left-start);padding:8px 12px;border-radius:6px;font-weight:600}
+  .services-right{flex:1;padding:6px;border:1px solid #eee;border-radius:6px;background:#fafafa;height:220px;display:flex;align-items:center}
+  .service-cards{display:flex;gap:14px;align-items:center;width:100%;padding:0 8px height:100%}
+  .s-card{width:45%; height: 100px; background:#222;color:#fff;border-radius:6px;padding:16px;position:relative;overflow:hidden}
+  .s-card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.28}
+  .s-card h4{position:relative;z-index:2;margin-bottom:6px}
+  .s-card p{position:relative;z-index:2;color:rgba(255,255,255,.85);font-size:13px}
+
+  /* projects row */
+  .projects{max-width:var(--maxw);margin:22px auto;padding:8px 20px}
+  .projects h3{color:#c62828;margin-bottom:12px}
+  .proj-row{display:flex;gap:12px;align-items:center}
+  .proj-row img{width:calc((100% - 48px)/5);height:120px;object-fit:cover;border-radius:6px;border:1px solid #e7e7e7}
+
+  /* Latest News */
+  .news{max-width:var(--maxw);margin:22px auto;padding:8px 20px}
+  .news h3{margin-bottom:12px}
+  .news-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+  .news-card{background:#fff;border:1px solid #eee;padding:12px;border-radius:6px}
+  .news-card img{width:100%;height:130px;object-fit:cover;border-radius:6px;margin-bottom:8px}
+  .news-card p{color:#333;font-weight:600;margin-bottom:8px}
+  .news-card .meta{font-size:13px;color:var(--muted)}
+
+  /* Testimonials strip */
+  .test-strip{background:#111;color:#fff;padding:26px 0}
+  .test-inner{max-width:var(--maxw);margin:0 auto;padding:0 20px}
+  .test-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:18px}
+  .test-top h4{color:#ff6f6f}
+  .test-cards{display:flex;gap:12px}
+  .test-card{background:#1a1a1a;padding:18px;border-radius:6px;flex:1}
+  .stars{color:#f5d34b;margin-bottom:10px}
+
+  /* Footer */
+  footer.site{background:#0b0b0b;color:#ccc;padding:36px 20px;margin-top:18px}
+  .foot-inner{max-width:var(--maxw);margin:0 auto;display:flex;gap:20px;justify-content:space-between}
+  .foot-inner .col{flex:1}
+  .foot-inner h5{color:#fff;margin-bottom:10px}
+
+  /* small devices */
+  @media (max-width:980px){
+    .hero {height:520px;background-position:top}
+    .hero-left h1{font-size:44px}
+    .why{flex-direction:column}
+    .services-row{flex-direction:column}
+    .services-left{width:100%}
+    .services-right{width:100%;height:auto;padding:16px}
+    .s-card{width:48%}
+    .proj-row img{width:100%}
+    .news-grid{grid-template-columns:1fr}
+    .test-cards{flex-direction:column}
+    .topbar .wrap{padding:0 12px}
+    .nav{display:none}
+  }
+  @media (max-width:480px){
+    .hero{height:420px}
+    .hero-left h1{font-size:34px}
+    .hero-left p{font-size:14px}
+    .partners img{height:26px}
+    .proj-row img{height:90px}
+  }
+</style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <div class="topbar">
+    <div class="wrap">
+      <div class="brand">
+        <div class="logo-mark">RS</div>
+        <div style="color:#fff;font-weight:600">RIS SERVICE</div>
+      </div>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="About.html">About</a>
+        <a href="Team.html">Team</a>
+        
+         <a href="project.html">Our Project</a>
+        <a href="Service.html">Our Services</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <button class="btn-contact">Contact Us</button>
+    </div>
+  </div>
+
+
+  <header class="hero" role="banner" aria-label="Hero banner">
+    <div class="hero-inner">
+    
+    </div>
+  </header>
+
+  <div class="partners-bar">
+    <div class="wrap">
+      <div class="title">Our Tech Partners</div>
+      <div class="partners" aria-hidden="true">
+        <img src="data:image/png;base64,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" alt="Windows">
+
+        <img src="data:image/png;base64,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" alt="Honeywell">
+
+        <img src="data:image/png;base64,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" alt="WD">
+
+        <img src="data:image/png;base64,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" alt="D-Link">
+      </div>
+    </div>
+  </div>
+
+  
+  <main>
+   
+    <section class="why" aria-label="Why choose us">
+      <div class="why-left"><img src="images.jpeg" alt="Why image"></div>
+      <div class="why-right">
+        <h5>Why</h5>
+        <h3>Choose Us</h3>
+        <p>We follow best practices and are committed to delivering reliable, efficient solutions. Our methodology is proven with experienced staff who understand client needs and deliver consistent results. We provide fast response and support via phone, email or chat.</p>
+      </div>
+    </section>
+
+    <section class="services-row" aria-label="Our services">
+      <div class="services-left">
+        <h4>Our Services</h4>
+        <p><strong>Random IT Solutions Pvt. Ltd.</strong> is a totally IT solutions and service provider. We provide a diverse range of IT infrastructure and services.</p>
+        <div style="margin-top:12px"><span class="cta">Explore All Services</span></div>
+      </div>
+
+      <div class="services-right">
+        <div class="service-cards">
+          <div class="s-card">
+            <img src="Frame9.png" alt="">
+            <h4>Service 1</h4>
+            <p>IT infrastructure, servers, and cloud support.</p>
+          </div>
+
+          <div class="s-card">
+            <img src="Frame 10.png" alt="">
+            <h4>Service 2</h4>
+            <p>Security, CCTV setup and access control.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+   
+    <section class="projects" aria-label="Projects">
+      <h3 style="margin-bottom:10px;">Our Projects</h3>
+      <div class="proj-row">
+        <img src="Frame 22.png" alt="proj1">
+        <img src="Frame 22.png" alt="proj2">
+        <img src="Frame 22.png" alt="proj3">
+        <img src="Frame 22.png" alt="proj4">
+        <img src="Frame 22.png" alt="proj5">
+      </div>
+      <div style="text-align:center;margin-top:12px"><small style="color:#777">View All Projects</small></div>
+    </section>
+
+    <!-- LATEST NEWS -->
+    <section class="news" aria-label="Latest news">
+      <h3 style="margin-bottom:10px;color:var(--accent)">Latest News</h3>
+      <div class="news-grid">
+        <article class="news-card">
+          <img src="Frame 22.png" alt="">
+          <p>IT Solutions and Services</p>
+          <div class="meta">05 Jul 2025 • updates</div>
+        </article>
+
+        <article class="news-card">
+          <img src="Frame 22.png" alt="">
+          <p>New Tech Implementation</p>
+          <div class="meta">21 Jun 2025 • news</div>
+        </article>
+
+        <article class="news-card">
+          <img src="Frame 22.png" alt="">
+          <p>Customer Story</p>
+          <div class="meta">07 May 2025 • case study</div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+ 
+  <section class="test-strip" aria-label="Testimonials">
+    <div class="test-inner">
+      <div class="test-top">
+        <h4 style="color:#ff6f6f">See What Our Clients Say About Us</h4>
+        <div style="color:#fff"><small>★★★★★</small></div>
+      </div>
+      <div class="test-cards">
+        <div class="test-card"><div class="stars">★★★★★</div><p>"Their work is professional and timely. Highly recommended!"</p></div>
+        <div class="test-card"><div class="stars">★★★★★</div><p>"Great team and support. Our systems run smoothly now."</p></div>
+        <div class="test-card"><div class="stars">★★★★★</div><p>"Fast response and excellent communication."</p></div>
+      </div>
+    </div>
+  </section>
+
+ 
+  <footer class="site">
+    <div class="foot-inner">
+      <div class="col">
+        <h5>Contact</h5>
+        <div style="color:#999">support@risservice.com<br>+91 98765 43210<br>Address line 1, City</div>
+      </div>
+      <div class="col">
+        <h5>Quick Links</h5>
+        <div style="color:#999">Home • Services • Projects • Careers</div>
+      </div>
+      <div class="col">
+        <h5>Follow Us</h5>
+        <div style="color:#999">FB • TW • IN</div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

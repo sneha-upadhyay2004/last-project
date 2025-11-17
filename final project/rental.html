@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Services at RIS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: #fff;
+    }
+
+    .topbar{position:fixed;left:0;right:0;top:0;height:68px;background:rgba(10,10,10,.55);backdrop-filter:blur(4px);z-index:50}
+  .topbar .wrap{display:flex;align-items:center;justify-content:space-between;height:68px;padding:0 20px}
+  .brand{display:flex;align-items:center;gap:12px;color:#fff}
+  .logo-mark{width:46px;height:34px;border-radius:6px;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#ff4d6d,#8f2fff);color:#fff;font-weight:700}
+  .nav{display:flex;gap:18px;align-items:center}
+  .nav a{color:#eee;font-size:14px;padding:8px 6px}
+  .btn-contact{background:#ff3b4d;color:#fff;padding:8px 14px;border-radius:6px;border:none;font-weight:600;cursor:pointer}
+
+
+    /* Header Section */
+    .header {
+      background: url('header-image.jpg') center/cover no-repeat;
+      padding: 80px 20px;
+      color: white;
+      text-align: center;
+    }
+
+    .header h1 {
+      font-size: 40px;
+      font-weight: 700;
+      margin-bottom: 20px;
+    }
+
+    .header p {
+      width: 80%;
+      margin: auto;
+      opacity: 0.9;
+      line-height: 1.7;
+    }
+
+    /* About Section */
+    .section {
+      padding: 60px 6%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 40px;
+    }
+
+    .section img {
+      width: 40%;
+      border-radius: 10px;
+    }
+
+    .text-box h2 {
+      color: #d90000;
+      font-size: 22px;
+      margin-bottom: 5px;
+    }
+
+    .text-box h1 {
+      font-size: 32px;
+      margin-bottom: 15px;
+      font-weight: 700;
+    }
+
+    .text-box p {
+      line-height: 1.8;
+      margin-bottom: 15px;
+      color: #444;
+    }
+
+    .text-box button {
+      padding: 12px 25px;
+      border: 1px solid #000;
+      background: transparent;
+      font-size: 14px;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+
+    /* Inclusion Section */
+    .inclusion {
+      padding: 60px 6%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 40px;
+    }
+
+    .inclusion h2 { color: #d90000; }
+    .inclusion h1 { font-size: 30px; margin-bottom: 15px; }
+    .inclusion p { line-height: 1.8; color: #444; }
+
+    /* Testimonials */
+    .testimonials {
+      background: #111;
+      color: #fff;
+      padding: 70px 6%;
+    }
+
+    .testimonials h2 {
+      color: #ff3b3b;
+      margin: 0;
+      font-size: 24px;
+    }
+
+    .testimonials h1 {
+      font-size: 30px;
+      margin-top: 10px;
+      margin-bottom: 30px;
+      border-bottom: 1px solid #444;
+      padding-bottom: 10px;
+      width: fit-content;
+    }
+
+    .cards {
+      display: flex;
+      gap: 20px;
+      overflow-x: auto;
+    }
+
+    .card {
+      min-width: 300px;
+      background: #222;
+      padding: 20px;
+      border-radius: 10px;
+      color: #eee;
+    }
+
+    .footer {
+      background: #000;
+      color: white;
+      padding: 50px 6%;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+    }
+
+    .footer div { width: 250px; }
+    .footer a { color: white; display: block; margin-bottom: 8px; text-decoration: none; }
+    .footer p { margin: 5px 0; }
+
+    .copyright {
+      text-align: center;
+      background: #000;
+      padding: 20px;
+      color: #aaa;
+      font-size: 14px;
+    }
+
+  </style>
+</head>
+<body>
+
+      <div class="topbar">
+    <div class="wrap">
+      <div class="brand">
+        <div class="logo-mark">RS</div>
+        <div style="color:#fff;font-weight:600">RIS SERVICE</div>
+      </div>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="About.html">About</a>
+        <a href="Team.html">Team</a>
+        <a href="TechPartner.html">Tech Partner</a>
+         <a href="project.html">Our Project</a>
+        <a href="Service.html">Our Services</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <button class="btn-contact">Contact Us</button>
+    </div>
+  </div>
+  <div class="header">
+    <h1>Services at RIS</h1>
+    <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry...</p>
+  </div>
+
+  <div class="section">
+    <img src="data:image/jpeg;base64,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" alt="Person Image" />
+
+    <div class="text-box">
+      <h2>About</h2>
+      <h1>RIS Service</h1>
+      <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry...</p>
+      <button>Learn More</button>
+    </div>
+  </div>
+
+  <div class="inclusion">
+    <div>
+      <h2>Inclusions</h2>
+      <h1>In this Service</h1>
+      <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry...</p>
+    </div>
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeHeTDvluh73u0Ma3Itg9Ul7Akx0ITlb2JAg&s" alt="Service Person" />
+  </div>
+
+   <div class="section">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqY-Rx9AZqMbksmoiOS1p00G03eRnN_K4nhQ&s" alt="Person Image" />
+    <div class="text-box">
+      <h2>About</h2>
+      <h1>RIS Service</h1>
+      <p>Lorem Ipsum is simply dummy text of the printing and typesetting industry...</p>
+      <button>Learn More</button>
+    </div>
+  </div>
+
+  <div class="testimonials">
+    <h2>See What Our</h2>
+    <h1>Clients Say About This Service</h1>
+
+    <div class="cards">
+      <div class="card">
+        <p>★★★★★</p>
+        <p>This calendar app has been a lifesaver!</p>
+        <p><strong>Sophie Moore</strong><br>Head of Marketing</p>
+      </div>
+
+      <div class="card">
+        <p>★★★★★</p>
+        <p>I love how user-friendly this app is!</p>
+        <p><strong>Sophie Moore</strong><br>CTO</p>
+      </div>
+
+      <div class="card">
+        <p>★★★★★</p>
+        <p>This app has saved me so much time!</p>
+        <p><strong>Adam Gwadyr</strong></p>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer">
+    <div>
+      <p>📧 hello@randomitsolution.com</p>
+      <p>📞 +91 8488700418</p>
+      <p>📍 Gurugram, Haryana 122001</p>
+    </div>
+
+    <div>
+      <a href="#">Home</a>
+      <a href="#">Introduction</a>
+      <a href="#">Our Clients</a>
+      <a href="#">Our Services</a>
+    </div>
+
+    <div>
+      <a href="#">About Us</a>
+      <a href="#">Company</a>
+      <a href="#">Achievements</a>
+      <a href="#">Our Goals</a>
+    </div>
+
+    <div>
+      <p>Follow us:</p>
+      <p>🔗 Facebook</p>
+      <p>🔗 Twitter</p>
+      <p>🔗 LinkedIn</p>
+    </div>
+  </div>
+
+  <div class="copyright">© 2024 Global Infotech. All rights reserved.</div>
+
+</body>
+</html>

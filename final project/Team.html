@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Team Page</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Poppins', sans-serif;
+}
+.topbar{position:fixed;left:0;right:0;top:0;height:68px;background:rgba(10,10,10,.55);backdrop-filter:blur(4px);z-index:50}
+  .topbar .wrap{display:flex;align-items:center;justify-content:space-between;height:68px;padding:0 20px}
+  .brand{display:flex;align-items:center;gap:12px;color:#fff}
+  .logo-mark{width:46px;height:34px;border-radius:6px;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#ff4d6d,#8f2fff);color:#fff;font-weight:700}
+  .nav{display:flex;gap:18px;align-items:center}
+  .nav a{color:#eee;font-size:14px;padding:8px 6px}
+  .btn-contact{background:#ff3b4d;color:#fff;padding:8px 14px;border-radius:6px;border:none;font-weight:600;cursor:pointer}
+
+body{
+    background:#ffffff;
+}
+
+/* ---------------- HEADER ---------------- */
+
+.header{
+    background: url("https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1600&q=60") center/cover no-repeat;
+    padding:70px 10%;
+    text-align:center;
+    color:white;
+}
+
+.header h1{
+    font-size:40px;
+    font-weight:700;
+    margin-bottom:20px;
+}
+
+.header p{
+    max-width:900px;
+    margin:auto;
+    line-height:1.7;
+}
+
+/* ---------------- FOUNDER SECTION ---------------- */
+
+.founder-section{
+    display:flex;
+    align-items:center;
+    gap:40px;
+    padding:60px 10%;
+}
+
+.founder-section.reverse{
+    flex-direction:row-reverse;
+}
+
+.founder-section img{
+    width:340px;
+    height:360px;
+    object-fit:cover;
+    border-radius:10px;
+}
+
+.founder-text h3{
+    color:#c10000;
+    font-size:18px;
+    margin-bottom:6px;
+}
+
+.founder-text h2{
+    font-size:30px;
+    margin-bottom:15px;
+}
+
+.founder-text p{
+    line-height:1.7;
+    font-size:15px;
+}
+
+/* ---------------- TEAM SECTION ---------------- */
+
+.team-area{
+    padding:60px 10%;
+    text-align:center;
+}
+
+.team-area h3{
+    color:#c10000;
+    font-size:20px;
+}
+
+.team-area h1{
+    font-size:36px;
+    margin-top:5px;
+}
+
+.team-cards{
+    margin-top:40px;
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:40px;
+}
+
+.team-card{
+    width:260px;
+}
+
+.team-card img{
+    width:100%;
+    height:260px;
+    object-fit:cover;
+    border-radius:12px;
+}
+
+.team-card h2{
+    font-size:20px;
+    margin-top:12px;
+}
+
+.team-card p{
+    font-size:13px;
+    color:gray;
+}
+
+/* ---------------- FOOTER ---------------- */
+
+footer{
+    background:black;
+    color:white;
+    padding:50px 10%;
+    display:flex;
+    justify-content:space-between;
+    flex-wrap:wrap;
+}
+
+footer h4{
+    font-size:18px;
+    margin-bottom:15px;
+}
+
+footer p{
+    font-size:14px;
+    margin-bottom:8px;
+}
+
+.footer-col{
+    max-width:260px;
+}
+
+/* Social icons */
+.social-icons i{
+    font-size:22px;
+    margin-right:10px;
+}
+
+</style>
+
+</head>
+<body>
+
+      <div class="topbar">
+    <div class="wrap">
+      <div class="brand">
+        <div class="logo-mark">RS</div>
+        <div style="color:#fff;font-weight:600">RIS SERVICE</div>
+      </div>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="About.html">About</a>
+        <a href="Team.html">Team</a>
+        
+         <a href="project.html">Our Project</a>
+        <a href="Service.html">Our Services</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <button class="btn-contact">Contact Us</button>
+    </div>
+  </div>
+
+<!-- HEADER -->
+<section class="header">
+    <h1>Our team members</h1>
+    <p>
+        Lorem Ipsum is simply dummy text of the printing and typesetting industry. 
+        Lorem Ipsum has been the industry's standard dummy text ever since the 1500s,
+        when an unknown printer took a galley of type.
+    </p>
+</section>
+
+<!-- FOUNDER -->
+<section class="founder-section">
+    <img src="https://images.unsplash.com/photo-1595152772835-219674b2a8a6?auto=format&fit=crop&w=600&q=60">
+    <div class="founder-text">
+        <h3>Founders</h3>
+        <h2>Founder Name</h2>
+        <p>
+            Lorem Ipsum is simply dummy text of the printing and typesetting industry.
+            Lorem Ipsum has been the industry's standard dummy text ever since the 1500s,
+            when an unknown printer took a galley of type and scrambled it to make a type specimen book.
+        </p>
+    </div>
+</section>
+
+<!-- CO-FOUNDER -->
+<section class="founder-section reverse">
+    <img src="https://images.unsplash.com/photo-1595152772835-219674b2a8a6?auto=format&fit=crop&w=600&q=60">
+    <div class="founder-text">
+        <h3>Co-Founders</h3>
+        <h2>Founder Name</h2>
+        <p>
+            Lorem Ipsum is simply dummy text of the printing and typesetting industry.
+            Lorem Ipsum has been the industry's standard dummy text ever since the 1500s,
+            when an unknown printer took a galley of type and scrambled it to make a type specimen book.
+        </p>
+    </div>
+</section>
+
+<!-- TEAM SECTION -->
+<section class="team-area">
+    <h3>Let's Meet</h3>
+    <h1>Our Team</h1>
+
+    <div class="team-cards">
+
+        <div class="team-card">
+            <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=600&q=60">
+            <h2>Montel Alekendar</h2>
+            <p>PRODUCT DESIGNER</p>
+        </div>
+
+        <div class="team-card">
+            <img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?auto=format&fit=crop&w=600&q=60">
+            <h2>Qaniel Burnside</h2>
+            <p>BACK-END DEVELOPER</p>
+        </div>
+
+        <div class="team-card">
+            <img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?auto=format&fit=crop&w=600&q=60">
+            <h2>Liliano Moore</h2>
+            <p>UI/UX DESIGNER</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+
+    <div class="footer-col">
+        <p>hello@randomitsolution.com</p>
+        <p>+91 8448847018, +91 8507541015</p>
+        <p>2315/23D, 2nd floor, Near Sec-14 Gurugram, Haryana 122001</p>
+    </div>
+
+    <div class="footer-col">
+        <h4>Home</h4>
+        <p>Introduction</p>
+        <p>Our Clients</p>
+        <p>Our Services</p>
+        <p>Team Management</p>
+    </div>
+
+    <div class="footer-col">
+        <h4>About Us</h4>
+        <p>Company</p>
+        <p>Achievements</p>
+        <p>Our Goals</p>
+    </div>
+
+</footer>
+
+</body>
+</html>
